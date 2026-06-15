@@ -1,4 +1,6 @@
-﻿namespace Lab_2
+﻿using System.Diagnostics;
+
+namespace Lab_2
 {
     internal class Program
     {
@@ -9,6 +11,7 @@
 
 
             // Task - 1 (A)
+            // Write a program to change the case of entered character.
             //Console.Write("Enter character: ");
             //char ch = Console.ReadKey().KeyChar;
 
@@ -27,6 +30,8 @@
 
 
             // Task - 2 (A)
+            // Write a program to Replace lower case characters to upper case and Vice
+            // versa.
             //Console.Write("Enter your string: ");
             //string str = Console.ReadLine();
 
@@ -39,6 +44,8 @@
 
 
             // Task - 3 (A)
+            // Write a program to Replace lower case characters to upper case and Vice
+            // versa.
             //Console.Write("Enter first string: ");
             //string? str1 = Console.ReadLine();
 
@@ -53,6 +60,7 @@
 
 
             // Task - 4 (A)
+            // Find the second largest element from an array. 
             //Console.Write("Enter the number of elements you want: ");
             //int n = Convert.ToInt32(Console.ReadLine());
             //int[] nums = new int[n];
@@ -85,6 +93,8 @@
 
 
             // Task - 5 (A)
+            // Write a program to create a Simple Calculator for two numbers (Addition, 
+            // Multiplication, Subtraction, Division) [using elseif ladder &Switch Case] 
             //Console.WriteLine("--- Enter expression ---");
             //Console.Write("Enter first operand: ");
             //float o1 = Convert.ToInt32(Console.ReadLine());
@@ -109,29 +119,70 @@
 
 
 
-            // Task - 5 (B)
-            Console.Write("Enter the number of elements you want: ");
-            int n = Convert.ToInt32(Console.ReadLine());
-            int[] nums = new int[n];
+            // Task - 6 (B)
+            // Find the sum of all elements in an array.
+            //Console.Write("Enter the number of elements you want: ");
+            //int n = Convert.ToInt32(Console.ReadLine());
+            //int[] nums = new int[n];
 
-            Console.WriteLine("--- enter elements ---");
-            for (int i = 0; i < nums.Length; i++)
+            //Console.WriteLine("--- enter elements ---");
+            //for (int i = 0; i < nums.Length; i++)
+            //{
+            //    Console.Write($"Enter {i + 1} element: ");
+            //    nums[i] = Convert.ToInt32(Console.ReadLine());
+            //}
+
+            //int sum = 0;
+            //foreach (int i in nums)
+            //{
+            //    sum += i;
+            //}
+
+            //Console.Write("Sum of all elements: " + sum);
+
+
+
+            // Task - 7 (B)
+            // Count odd and even numbers in an array.
+            //Console.Write("Enter the number of elements you want: ");
+            //int n = Convert.ToInt32(Console.ReadLine());
+            //int[] nums = new int[n];
+
+            //Console.WriteLine("--- enter elements ---");
+            //for (int i = 0; i < nums.Length; i++)
+            //{
+            //    Console.Write($"Enter {i + 1} element: ");
+            //    nums[i] = Convert.ToInt32(Console.ReadLine());
+            //}
+
+            //int oddCount = 0, evenCount = 0;
+            //foreach (int i in nums)
+            //{
+            //    if (i % 2 == 0) evenCount++;
+            //    else oddCount++;
+            //}
+
+            //Console.WriteLine("Odd numbers count: " + oddCount);
+            //Console.WriteLine("Even numbers count: " + evenCount);
+
+
+
+
+            // Task - 8 (B)
+            Console.Write("Enter the string: ");
+            string? str = Console.ReadLine();
+
+            Console.Write("Enter the character you want to find: ");
+            char ch = Console.ReadKey().KeyChar;
+            Console.WriteLine();
+            int firstI = str.IndexOf(ch);
+            int lastI = str.LastIndexOf(ch);
+
+            for (int i = 0; i < str.Length; i++)
             {
-                Console.Write($"Enter {i + 1} element: ");
-                nums[i] = Convert.ToInt32(Console.ReadLine());
+                if (firstI == i || lastI == i) Console.Write("D");
+                else Console.Write(str[i]);
             }
-
-            int sum = 0;
-            foreach (int i in nums)
-            {
-                sum += i;
-            }
-
-            Console.Write("Sum of all elements: " + sum);
-
-
-
-
         }
     }
 }
