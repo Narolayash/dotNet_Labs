@@ -1,5 +1,7 @@
 <Solution>
+  <Project Path="Extra/Extra.csproj" Id="51c9279f-d237-4024-a784-4ac210f0d18e" />
   <Project Path="Lab_2/Lab_2.csproj" />
   <Project Path="Lab_3/Lab_3.csproj" Id="6f4e1f2e-3487-43e0-b345-ff6f7d2e8639" />
   <Project Path="Lab_4/Lab_4.csproj" Id="7dfd02b8-692b-4a81-864e-c8988507c5bd" />
+  <Project Path="Lab_5/Lab_5.csproj" Id="a0783ca6-c7d7-469b-ad8d-f9f651e341db" />
 </Solution>
